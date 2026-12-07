@@ -45,13 +45,8 @@ nav_order: 3
     >
   </li>
   <li>
-    <a href="https://unannouncedvc.com" target="_blank" rel="noopener"
-      ><span class="domain-name">Unannounced VC</span><span class="domain-url">unannouncedvc.com ↗</span></a
-    >
-  </li>
-  <li>
     <a href="https://unusualdegen.com" target="_blank" rel="noopener"><span class="domain-name">Unusual Degen</span><span class="domain-url">unusualdegen.com ↗</span></a>
   </li>
 </ul>
 
-<p class="footnote">Diversification is owning eleven domains instead of one.</p>
+<p class="footnote">Diversification is owning ten domains instead of one.</p>
