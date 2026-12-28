@@ -20,7 +20,7 @@ Focus areas: AI agents, LLM systems, retrieval/RAG, search infrastructure, and f
 - [About](https://kamathhrishi.github.io/): background and current work
 - [Projects](https://kamathhrishi.github.io/projects/): products and technical projects
 - [Blog](https://kamathhrishi.github.io/blog/): index of posts
-- [Portfolio](https://kamathhrishi.github.io/portfolio/): domains owned
+- [Domains](https://kamathhrishi.github.io/portfolio/): domains owned, including [sfcontext.com](https://sfcontext.com) and [contextsf.com](https://contextsf.com)
 
 ## Writing
 

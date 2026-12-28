@@ -23,9 +23,9 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "nav-portfolio",
-          title: "portfolio",
-          description: "Domains owned by Hrishikesh Kamath, including themarketcast.ai, stratalens.ai, and noleaf.app.",
+        },{id: "nav-domains",
+          title: "Domains",
+          description: "Domains owned by Hrishikesh Kamath, including sfcontext.com, contextsf.com, themarketcast.ai, stratalens.ai, and noleaf.app.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/portfolio/";
