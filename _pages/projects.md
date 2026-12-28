@@ -1,7 +1,7 @@
 ---
 layout: paper
 title: projects
-description: Projects by Hrishikesh Kamath, including TheMarketCast.ai, StrataLens AI, a distributed web crawler and search engine, and PySyft.
+description: Projects by Hrishikesh Kamath, including TheMarketCast.ai, SFContext, StrataLens AI, a distributed web crawler and search engine, and PySyft.
 permalink: /projects/
 nav: true
 nav_order: 1
@@ -24,7 +24,7 @@ nav_order: 1
       <h3 class="project-name"><span class="dot dot-web" aria-hidden="true"></span>Distributed web crawler and search engine</h3>
       <span class="project-year">2026</span>
     </div>
-    <p class="project-desc">My own web crawler and search engine, built from scratch. The index covers 500M+ pages, stays fresh within <span class="nowrap">1–2 days</span> and runs for under $250 a month. Rust crawlers run across a fleet of cheap machines, coordinated through Redis, and search runs on a distributed full-text index of the crawled pages.</p>
+    <p class="project-desc">I built the crawler and search engine behind <a href="https://sfcontext.com/">SFContext</a> from scratch. SFContext answers market research questions by comparing evidence across thousands of company websites. The index covers 500M+ pages, stays fresh within <span class="nowrap">1–2 days</span> and runs for under $250 a month. Rust crawlers run across a fleet of cheap machines, coordinated through Redis, and search runs on a distributed full-text index of the crawled pages.</p>
     <p class="project-tags">Rust · Redis · Tantivy</p>
     <p class="project-links">
       <a href="https://kamathhrishi.substack.com/p/building-a-web-search-engine-1-crawling" target="_blank" rel="noopener">Part 1: Crawling →</a>
