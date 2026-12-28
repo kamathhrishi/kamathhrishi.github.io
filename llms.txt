@@ -24,7 +24,7 @@ Focus areas: AI agents, LLM systems, retrieval/RAG, search infrastructure, and f
 - [About]({{ '/' | absolute_url }}): background and current work
 - [Projects]({{ '/projects/' | absolute_url }}): products and technical projects
 - [Blog]({{ '/blog/' | absolute_url }}): index of posts
-- [Portfolio]({{ '/portfolio/' | absolute_url }}): domains owned
+- [Domains]({{ '/portfolio/' | absolute_url }}): domains owned, including [sfcontext.com](https://sfcontext.com) and [contextsf.com](https://contextsf.com)
 
 ## Writing
 {% for post in site.data.blog_posts %}

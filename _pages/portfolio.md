@@ -1,13 +1,13 @@
 ---
 layout: paper
 permalink: /portfolio/
-title: portfolio
-description: Domains owned by Hrishikesh Kamath, including themarketcast.ai, stratalens.ai, and noleaf.app.
+title: Domains
+description: Domains owned by Hrishikesh Kamath, including sfcontext.com, contextsf.com, themarketcast.ai, stratalens.ai, and noleaf.app.
 nav: true
 nav_order: 3
 ---
 
-<h1 class="page-title">Portfolio</h1>
+<h1 class="page-title">Domains</h1>
 <p class="page-intro">I like investing in financial markets in general, but these are some alternative assets I own :P</p>
 
 <ul class="domain-list">
@@ -28,10 +28,16 @@ nav_order: 3
     >
   </li>
   <li>
+    <a href="https://contextsf.com" target="_blank" rel="noopener"><span class="domain-name">ContextSF</span><span class="domain-url">contextsf.com ↗</span></a>
+  </li>
+  <li>
     <a href="https://getopenings.com" target="_blank" rel="noopener"><span class="domain-name">Get Openings</span><span class="domain-url">getopenings.com ↗</span></a>
   </li>
   <li>
     <a href="https://noleaf.app" target="_blank" rel="noopener"><span class="domain-name">Noleaf</span><span class="domain-url">noleaf.app ↗</span></a>
+  </li>
+  <li>
+    <a href="https://sfcontext.com" target="_blank" rel="noopener"><span class="domain-name">SFContext</span><span class="domain-url">sfcontext.com ↗</span></a>
   </li>
   <li>
     <a href="https://stratalens.ai" target="_blank" rel="noopener"><span class="domain-name">Strata Lens</span><span class="domain-url">stratalens.ai ↗</span></a>
@@ -49,4 +55,4 @@ nav_order: 3
   </li>
 </ul>
 
-<p class="footnote">Diversification is owning ten domains instead of one.</p>
+<p class="footnote">Diversification is owning twelve domains instead of one.</p>
