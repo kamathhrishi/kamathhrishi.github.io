@@ -8,11 +8,12 @@ Focus areas: AI agents, LLM systems, retrieval/RAG, search infrastructure, and f
 
 ## Background
 
-- After 5–6 years of trading and investing in public markets, tried founding his own startup, [StrataLens AI](https://www.stratalens.ai), a platform for public market equity research covering 500+ tech companies, whose SEC filings agent scored 91% on FinanceBench. It is no longer live, and the code is open source at https://github.com/kamathhrishi/finance-agent.
+- After 5–6 years of trading and investing in public markets, he tried building a startup called [StrataLens AI](https://github.com/kamathhrishi/finance-agent). The platform helped analysts use research agents to study public equity markets. He later open-sourced it.
 - Built [TheMarketCast.ai](https://themarketcast.ai), a tool for tracking private fundraising activity, which processed 450K+ SEC Form D filings and reached ~3,000 weekly active users before becoming part of Smartkarma.
-- Building his own distributed web crawler and search engine, which searches over the pages it crawls: an index of 500M+ pages that stays fresh within 1–2 days and runs for under $250/month.
+- His current side project is [SF Context](https://kamathhrishi.github.io/#sf-context), a platform for large-scale web analysis and dataset curation with AI agents. He built Openings and Disclosed on the same corpus of roughly 500 million web pages.
+- He built [Exposure](https://kamathhrishi.github.io/#exposure) so people could create model portfolios around investment themes.
 - Previously a founding engineer at an Accel-backed startup in India, taking products from customer discovery to production.
-- Core contributor to OpenMined's [PySyft](https://github.com/OpenMined/PySyft), an open-source privacy-preserving machine learning library.
+- Former core contributor to OpenMined's [PySyft](https://github.com/OpenMined/PySyft), an open-source privacy-preserving machine learning library.
 - Master's in Electrical and Computer Engineering, University of Delaware.
 
 ## Pages
@@ -24,6 +25,7 @@ Focus areas: AI agents, LLM systems, retrieval/RAG, search infrastructure, and f
 
 ## Writing
 
+- [What if you could query the web like a database?](https://kamathhrishi.substack.com/p/what-if-you-could-query-the-web-like) (December 2026): How I built SF Context to analyze pricing pages, job listings and company disclosures at scale.
 - [What 45,000+ Companies' Disclosures Reveal About the AI Stack](https://kamathhrishi.substack.com/p/i-analyzed-the-ai-stack-used-by-40000) (November 2026): Part 2 of the vendor study. Which AI model providers, infra and tools companies name, and how that changed over a month.
 - [I Analyzed the Software Stack Used by 45,000+ Companies](https://kamathhrishi.substack.com/p/i-analyzed-the-software-stack-used) (November 2026): Using my web crawl to read companies' public subprocessor lists, and what they show about the most-used and fastest-growing software vendors.
 - [What I Learned Trying to Get an AI Agent to Build and Market Something](https://kamathhrishi.substack.com/p/what-i-learned-trying-to-get-an-ai) (October 2026): Letting an agent find an idea, build it, and find users on its own. Taste and agent identity were the real bottlenecks.
