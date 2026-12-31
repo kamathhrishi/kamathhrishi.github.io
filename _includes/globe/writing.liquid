@@ -1,0 +1,43 @@
+<section id="writing">
+  <div class="section-head">
+    <h2>Writing</h2>
+    <div class="topics" role="group" aria-label="Filter articles by topic">
+      <button data-filter="all" aria-pressed="true">All</button>
+      <button data-filter="ai" aria-pressed="false">AI</button>
+      <button data-filter="markets" aria-pressed="false">Markets</button>
+      <button data-filter="web" aria-pressed="false">Web data</button>
+    </div>
+  </div>
+  <ul class="articles" id="articles">
+    {% for post in site.data.blog_posts %}
+      <li
+        data-topic="{{ post.topic | default: 'other' | escape }}"
+        {% if post.featured_url %}
+          class="featured-post"
+        {% endif %}
+      >
+        <a href="{{ post.url | escape }}">
+          <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%b %Y' }}</time>
+          <span>{{ post.title | escape_once }}</span>
+          {% case post.topic %}
+            {% when 'web' -%}
+              <small>Web data</small>
+            {% when 'ai' -%}
+              <small>AI</small>
+            {% when 'markets' -%}
+              <small>Markets</small>
+          {% endcase %}
+        </a>
+        {% if post.featured_url %}
+          <p>
+            Featured in <a class="underline" href="{{ post.featured_url | escape }}">{{ post.featured_in | escape }}</a>
+          </p>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+  <div class="article-actions">
+    <button class="all-posts" aria-controls="articles" aria-expanded="false">Show all articles</button>
+    <a class="underline" href="https://kamathhrishi.substack.com/subscribe">Subscribe on Substack</a>
+  </div>
+</section>

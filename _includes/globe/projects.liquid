@@ -1,0 +1,261 @@
+<section id="projects" aria-label="Projects">
+  <div class="section-head"><h2>Selected work</h2></div>
+  <div class="projects-list">
+    <article class="project" id="sf-context">
+      <svg class="art" viewBox="0 0 128 96" aria-hidden="true">
+        <g stroke="#266f72" stroke-width="1.4" stroke-linejoin="round" fill="#bbdfd9">
+          <ellipse cx="64" cy="72" rx="39" ry="10" stroke="none" fill="#e1efe9"/>
+          <path d="M29 49v14a35 12 0 0 0 70 0V49Z" fill="#90c2b9"/>
+          <ellipse cx="64" cy="49" rx="35" ry="12" fill="#f3fbef"/>
+          <path d="M29 34v13a35 12 0 0 0 70 0V34Z" fill="#afe0d6"/>
+          <ellipse cx="64" cy="34" rx="35" ry="12" fill="#f3fbef"/>
+          <path d="M29 19v13a35 12 0 0 0 70 0V19Z"/>
+          <ellipse cx="64" cy="19" rx="35" ry="12" fill="#e7f5eb"/>
+          <path d="M43 20q9-8 40-3m-33 6q14-5 25-2M39 32l10 3m-10 12 10 3m-10 13 10 3" fill="none" stroke-linecap="round"/>
+          <circle cx="87" cy="33" r="2" fill="#296e6b"/><circle cx="87" cy="48" r="2" fill="#296e6b"/><circle cx="87" cy="64" r="2" fill="#296e6b"/>
+        </g>
+      </svg>
+      <div>
+        <h3>SF Context</h3>
+        <p>
+          I built SF Context as a side project for large-scale web analysis. With a single prompt, an AI agent can build and analyze a dataset from my
+          index of roughly <strong>500 million web pages</strong>.
+        </p>
+        <h4 id="example-title">Example analysis</h4>
+        <figure class="pricing-study" aria-labelledby="example-title pricing-question">
+          <figcaption>
+            <h5 id="pricing-question">How many AI companies charge for results?</h5>
+            <p>
+              I used SF Context to compare nearly 10,000 pricing pages. Of the roughly 1,300 that listed a unit price, only about 20 charged for an
+              outcome like a resolved support ticket.
+            </p>
+            <button type="button" class="underline" data-demo="sfcontext" aria-haspopup="dialog">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></g>
+              </svg>
+              View screenshot
+            </button>
+          </figcaption>
+          <img
+            src="{{ '/assets/globe/screens/sfcontext-pricing.png' | relative_url }}"
+            width="2264"
+            height="1542"
+            loading="lazy"
+            decoding="async"
+            alt="The AI pricing tab in SF Context. Usage pricing was most common, followed by per-seat pricing and then outcome pricing."
+          >
+        </figure>
+        <section class="related" aria-labelledby="related-title">
+          <h4 id="related-title">Related tools</h4>
+          <p>I built Openings and Disclosed on the same corpus of web pages that powers SF Context.</p>
+          <div class="tools">
+            <div class="tool-entry">
+              <button
+                type="button"
+                class="tool"
+                id="openings"
+                data-demo="openings"
+                aria-haspopup="dialog"
+                aria-label="View screens from Openings, over 2 million job listings"
+              >
+                <svg class="tool-art" viewBox="0 0 128 96" aria-hidden="true">
+                  <g stroke="#995526" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round">
+                    <path d="m16 66 54-23 42 21-55 25Z" fill="#f4e3ca" stroke="none"/>
+                    <path d="m23 34 52-22 28 13c3 1 4 3 4 7v32L53 87 22 72V39Z" fill="#f1a469"/>
+                    <path d="m23 34 52-22 28 13-52 23Z" fill="#ffdeb4"/>
+                    <path d="m51 48 55-24v41L51 87Z" fill="#f9c489"/>
+                    <path d="m23 34 28 14v39L22 72V39Z" fill="#e09a61"/>
+                    <path d="M54 46 106 23v20L82 57l-28 9Z" fill="#ffdcaa"/>
+                    <path d="M55 32v-8q0-5 4-7l13-6q4-1 5 2v10l-4 2v-9l-14 6v8Z" fill="#fdeddb"/>
+                    <path d="m77 54 8-4v9l-8 4Z" fill="#fff7df"/>
+                    <path d="m31 42 11 5v31l-11-5Z" fill="#f7be87"/>
+                    <path d="m35 53 4 2m-4 4 4 2" fill="none"/>
+                  </g>
+                </svg>
+                <span
+                  ><span class="tool-name"
+                    >Openings
+                    <svg aria-hidden="true">
+                      <use href="#photos"/>
+                    </svg>
+                  </span>
+                  <span class="tool-stat">Over 2 million job listings</span></span
+                >
+              </button>
+              <div class="tool-links">
+                <a class="underline" href="https://kamathhrishi.substack.com/p/what-if-you-could-query-the-web-like#%C2%A7introducing-sf-context"
+                  >Job postings study</a
+                >
+              </div>
+            </div>
+            <div class="tool-entry">
+              <button
+                type="button"
+                class="tool"
+                id="disclosed"
+                data-demo="disclosed"
+                aria-haspopup="dialog"
+                aria-label="View screens from Disclosed, over 500,000 vendor disclosures"
+              >
+                <svg class="tool-art" viewBox="0 0 128 96" aria-hidden="true">
+                  <g stroke="#685293" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round">
+                    <path d="M22 31 64 11l42 19v41L64 90 22 71Z" fill="#eee7f9" stroke="none"/>
+                    <path d="m27 30 39-17 33 15v43L60 87 27 72Z" fill="#c6b6e6"/>
+                    <path d="m32 24 31-13 9 4 0 7 26 12-36 17-30-14Z" fill="#f3effc"/>
+                    <path d="m39 24 22-10 33 15v35L68 76 39 61Z" fill="#f9f7fe"/>
+                    <path d="m51 24 10-5 23 11M59 29l8-4 17 8" fill="none"/>
+                    <path d="M25 29 60 45v40L25 69Z" fill="#bba9e0"/>
+                    <path d="m60 45 39-17v42L60 87Z" fill="#d7ccf0"/>
+                    <path d="m25 29 15 7 6-3 15 7 38-17v7L60 48 25 32Z" fill="#e2d9f6"/>
+                    <path d="m68 57 23-10m-23 16 15-7" fill="none"/>
+                    <circle cx="92" cy="68" r="13" fill="#fcfaff"/>
+                    <path d="m86 68 4 4 8-9" fill="none" stroke-width="2.4"/>
+                  </g>
+                </svg>
+                <span
+                  ><span class="tool-name"
+                    >Disclosed
+                    <svg aria-hidden="true">
+                      <use href="#photos"/>
+                    </svg>
+                  </span>
+                  <span class="tool-stat">Over 500,000 vendor disclosures</span></span
+                >
+              </button>
+              <div class="tool-links">
+                <a class="underline" href="https://kamathhrishi.substack.com/p/i-analyzed-the-software-stack-used">Software stack</a>
+                <a class="underline" href="https://kamathhrishi.substack.com/p/i-analyzed-the-ai-stack-used-by-40000">AI stack</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+      <time>2026</time>
+    </article>
+    <article class="project">
+      <svg class="art" viewBox="0 0 128 96" aria-hidden="true">
+        <g stroke="#6b579b" stroke-width="1.4" stroke-linejoin="round" fill="#ddd4f3">
+          <path d="M17 56 70 35l40 18-51 24Z" fill="#b9a3e3"/><path d="M17 47 70 26l40 18-51 24Z"/><path d="M17 38 70 17l40 18-51 24Z" fill="#f7f3ff"/>
+          <path d="m36 38 27-11m-20 15 34-14m-25 16 24-10m-16 13 14-6"/>
+          <path d="m89 40 14 21q2 4 6 1t1-5L94 36Z" fill="#9e89c8"/>
+          <circle cx="82" cy="29" r="17" fill="#d0beee"/><circle cx="82" cy="29" r="13.5" fill="#fcfbf6" fill-opacity=".72"/>
+          <path d="M74 30q0-7 8-8" stroke-linecap="round" stroke-width="2.5" stroke="white" fill="none"/>
+        </g>
+      </svg>
+      <div>
+        <h3 id="stratalens"><a href="https://github.com/kamathhrishi/finance-agent">StrataLens AI</a></h3>
+        <p>
+          I tried to turn my interest in investing into a startup. StrataLens was a platform where analysts could use research agents to study public
+          equity markets.
+        </p>
+        <div class="more-links">
+          <a class="underline" href="https://kamathhrishi.substack.com/p/building-agentic-rag-for-financial">How I built it</a
+          ><a class="underline" href="https://www.youtube.com/watch?v=3KwY8c-m2nc">Watch demo</a
+          ><a class="underline" href="https://github.com/kamathhrishi/finance-agent">Code</a>
+        </div>
+      </div>
+      <span class="year">2025–26</span>
+    </article>
+    <article class="project" id="exposure">
+      <svg class="art" viewBox="0 0 128 96" aria-hidden="true">
+        <g stroke="#266f72" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round">
+          <path d="m14 60 50-23 50 23-50 24Z" fill="#d3eae3"/>
+          <path d="m14 54 50-23 50 23v5L64 82 14 59Z" fill="#94c2b9"/>
+          <path d="m14 54 50-23 50 23-50 23Z" fill="#f1faf6"/>
+          <path d="m35 45 49 23M51 37l50 23m-69 2 50-23M48 70l50-24" fill="none" stroke-dasharray="2 3" opacity=".65"/>
+          <path d="M33 53V34m30 30V42m28-3V16M60 38V21" fill="none" stroke-dasharray="2 3"/>
+          <path d="m33 34 27-13 3 21 28-26M33 34l30 8m-3-21 31-5" fill="none"/>
+          <circle cx="33" cy="34" r="6" fill="#98d4c2"/>
+          <circle cx="60" cy="21" r="5" fill="#b5e0d1"/>
+          <circle cx="63" cy="42" r="7" fill="#5fb8a4"/>
+          <circle cx="91" cy="16" r="6" fill="#e2f5ee"/>
+          <g fill="#449887"><ellipse cx="33" cy="53" rx="4" ry="2"/><ellipse cx="63" cy="64" rx="4" ry="2"/><ellipse cx="91" cy="39" rx="4" ry="2"/></g>
+        </g>
+      </svg>
+      <div>
+        <h3>Exposure</h3>
+        <p>
+          I built Exposure so people could create model portfolios around themes like rising electricity demand from AI data centers. You could
+          explore over <strong>40,000 assets</strong>, compare long-only and long/short portfolios and see why each holding fit the theme.
+        </p>
+        <div class="more-links">
+          <a
+            class="film-link underline"
+            href="{{ '/assets/globe/media/exposure.mp4' | relative_url }}"
+            aria-haspopup="dialog"
+            aria-controls="exposure-film"
+          >
+            <svg aria-hidden="true" viewBox="0 0 16 16">
+              <path d="M3.5 2a.8.8 0 0 1 1.2-.7l9.1 6a.8.8 0 0 1 0 1.4l-9.1 6a.8.8 0 0 1-1.2-.7Z"/>
+            </svg>
+            Watch launch video <span>1:12</span></a
+          >
+          <button class="underline" type="button" data-demo="exposure" aria-label="View screens from Exposure" aria-haspopup="dialog">
+            View screens
+          </button>
+          <button class="underline" type="button" data-demo="exposure" data-start="2" aria-haspopup="dialog">Portfolio example</button>
+        </div>
+      </div>
+      <time>2026</time>
+    </article>
+    <article class="project">
+      <svg class="art" viewBox="0 0 128 96" aria-hidden="true">
+        <g stroke="#975824" stroke-width="1.35" fill="#fff5df" stroke-linejoin="round">
+          <path d="M18 62 68 42 109 58 59 80Z" fill="#f3d9b8"/>
+          <g fill="#eaa866"><path d="m30 52 11-4 9 4v12l-11 5-9-4Z"/><path d="m49 35 11-4 9 4v22l-11 5-9-4Z"/><path d="m68 38 11-4 9 4v12l-11 5-9-4Z"/><path d="m87 17 11-4 9 4v26l-11 5-9-4Z"/></g>
+          <path d="m30 52 9 4v13l-9-4Zm19-17 9 4v23l-9-4Zm19 3 9 4v13l-9-4Zm19-21 9 4v27l-9-4Z" fill="#f7cfa7"/>
+          <path d="m30 52 11-4 9 4-11 4Zm19-17 11-4 9 4-11 4Zm19 3 11-4 9 4-11 4Zm19-21 11-4 9 4-11 4Z"/>
+          <path d="m21 43 23-22 19 5L84 9" fill="none" stroke-dasharray="2.5 2.5"/>
+          <circle cx="21" cy="43" r="2.5"/><circle cx="44" cy="21" r="2.5"/><circle cx="63" cy="26" r="2.5"/><circle cx="84" cy="9" r="2.5"/>
+        </g>
+      </svg>
+      <div>
+        <h3 id="marketcast">TheMarketCast.ai</h3>
+        <p>
+          I built a tool to track private fundraising across more than <strong>450,000 SEC filings</strong>. It grew to over
+          <strong>3,000 weekly users</strong> and is now part of <a class="underline" href="https://www.smartkarma.com/home/">Smartkarma</a>.
+        </p>
+      </div>
+      <time>2025</time>
+    </article>
+    <article class="project">
+      <svg class="art" viewBox="0 0 128 96" aria-hidden="true">
+        <g stroke="#226f6c" stroke-width="1.45" stroke-linejoin="round" fill="#cfeae0">
+          <path d="M17 48 62 13l47 27-45 38Z" stroke-dasharray="3 3" fill="none"/>
+          <path d="m34 31 30-13 30 13v33L64 78 34 64Z"/><path d="m64 45 30-14v33L64 78Z" fill="#8ac4b6"/><path d="m34 31 30 14 30-14-30-13Z" fill="#f3fbef"/>
+          <path d="M34 31 17 48l47-3 45-5-15-9M64 45l-1-32M17 48l17 16m60 0 15-24" fill="none"/>
+          <circle cx="17" cy="48" r="4.5"/><circle cx="63" cy="13" r="4.5"/><circle cx="109" cy="40" r="4.5"/><circle cx="64" cy="78" r="4.5"/>
+          <circle cx="64" cy="45" r="6" fill="#328875"/>
+        </g>
+      </svg>
+      <div>
+        <h3><a href="https://github.com/OpenMined/PySyft">PySyft</a></h3>
+        <p>
+          I was a core contributor to PySyft, an open-source library from OpenMined. I worked on ways for teams to train machine learning models
+          together without sharing their private data.
+        </p>
+      </div>
+      <span class="year">2019–22</span>
+    </article>
+  </div>
+  <details class="other">
+    <summary>
+      <svg aria-hidden="true">
+        <use href="#expand"/>
+      </svg>
+      More projects
+    </summary>
+    <div>
+      <a class="underline" href="https://github.com/kamathhrishi/sourcemapr">SourceMapR</a>
+      <p>I built a tool that shows developers where their software misread or split up a document before passing it to an AI model.</p>
+    </div>
+    <div>
+      <strong>Financial podcast platform</strong>
+      <p>I built an app that made a personalized podcast about the stocks in your portfolio.</p>
+    </div>
+    <div>
+      <a class="underline" href="https://github.com/kamathhrishi/GreyNSights">GreyNSights</a>
+      <p>A Python library for analyzing sensitive data while protecting individual records.</p>
+    </div>
+  </details>
+</section>

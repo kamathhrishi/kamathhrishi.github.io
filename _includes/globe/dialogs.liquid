@@ -1,0 +1,82 @@
+<dialog id="domains-list" aria-labelledby="domains-title">
+  <div class="dialog-title">
+    <h2 id="domains-title">Domains</h2>
+    <form method="dialog">
+      <button aria-label="Close domains">
+        <svg aria-hidden="true">
+          <use href="#xmark"/>
+        </svg>
+      </button>
+    </form>
+  </div>
+  <p>Diversification is owning twelve domains instead of one.</p>
+  <ul>
+    <li><a href="https://alexwang.lol">alexwang.lol</a></li>
+    <li><a href="https://arewehiringthesame.com">arewehiringthesame.com</a></li>
+    <li><a href="https://asdisclosed.com">asdisclosed.com</a></li>
+    <li><a href="https://communitynoted.com">communitynoted.com</a></li>
+    <li><a href="https://contextsf.com">contextsf.com</a></li>
+    <li><a href="https://getopenings.com">getopenings.com</a></li>
+    <li><a href="https://noleaf.app">noleaf.app</a></li>
+    <li><a href="https://sfcontext.com">sfcontext.com</a></li>
+    <li><a href="https://stratalens.ai">stratalens.ai</a></li>
+    <li><a href="https://themarketcast.ai">themarketcast.ai</a></li>
+    <li><a href="https://theunsloppable.com">theunsloppable.com</a></li>
+    <li><a href="https://unusualdegen.com">unusualdegen.com</a></li>
+  </ul>
+</dialog>
+<dialog id="gallery" aria-labelledby="gallery-title">
+  <div class="dialog-title">
+    <h2 id="gallery-title"></h2>
+    <form method="dialog">
+      <button aria-label="Close screenshots">
+        <svg aria-hidden="true">
+          <use href="#xmark"/>
+        </svg>
+      </button>
+    </form>
+  </div>
+  <a class="archive-image" target="_blank" rel="noopener" aria-label="Open full-size screenshot in a new tab"><img alt="" id="gallery-shot"></a>
+  <p id="gallery-description" aria-live="polite"></p>
+  <div class="archive-links" data-for="openings" hidden>
+    <button class="underline" type="button" data-demo="openings" data-start="1">See matching roles</button>
+  </div>
+  <div class="archive-links" data-for="disclosed" hidden>
+    <a class="underline" href="https://kamathhrishi.substack.com/p/i-analyzed-the-software-stack-used" target="_blank" rel="noopener"
+      >Software stack study</a
+    >
+    <a class="underline" href="https://kamathhrishi.substack.com/p/i-analyzed-the-ai-stack-used-by-40000" target="_blank" rel="noopener"
+      >AI stack study</a
+    >
+  </div>
+  <div class="archive-controls">
+    <button type="button" id="prev-shot">Previous</button>
+    <div><span id="gallery-position"></span><a class="full-size underline" target="_blank" rel="noopener">Full size</a></div>
+    <button type="button" id="next-shot">Next</button>
+  </div>
+</dialog>
+<dialog id="exposure-film" aria-labelledby="film-title">
+  <div class="dialog-title">
+    <h2 id="film-title">Exposure</h2>
+    <form method="dialog">
+      <button aria-label="Close launch video">
+        <svg aria-hidden="true">
+          <use href="#xmark"/>
+        </svg>
+      </button>
+    </form>
+  </div>
+  <video
+    controls
+    playsinline
+    preload="none"
+    width="1200"
+    height="1200"
+    poster="{{ '/assets/globe/media/exposure-poster.jpg' | relative_url }}"
+    aria-label="Exposure launch video"
+    aria-describedby="film-description"
+  ></video>
+  <p id="film-description">
+    I made this launch video with Codex. The gold example shows how the portfolio changes when you switch between long/short and long-only.
+  </p>
+</dialog>

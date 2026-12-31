@@ -221,7 +221,8 @@ sass:
 
 jekyll-minifier:
   compress_javascript: false # set to false since we are using terser as the js minifier
-  exclude: ["robots.txt", "llms.txt", "assets/js/search/*.js"]
+  # The CSS compressor breaks calc() expressions containing custom properties.
+  exclude: ["robots.txt", "llms.txt", "assets/js/search/*.js", "assets/globe/style.css"]
 
 # -----------------------------------------------------------------------------
 # Terser

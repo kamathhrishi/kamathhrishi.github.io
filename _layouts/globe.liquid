@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+  <head>
+    {% include metadata.liquid %}
+    <meta name="theme-color" content="#fcfbf6">
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    {% for src in site.external_sources %}
+      {% if src.rss_url %}
+        <link rel="alternate" type="application/rss+xml" title="{{ src.name | escape }}" href="{{ src.rss_url | escape }}">
+      {% endif %}
+    {% endfor %}
+    <link rel="icon" href="{{ '/assets/globe/mark.svg' | relative_url }}">
+    <link rel="preload" href="{{ '/assets/globe/fonts/serif.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="{{ '/assets/globe/fonts/italic.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="{{ '/assets/globe/fonts/inter.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="{{ '/assets/globe/style.css' | relative_url | bust_file_cache }}">
+    <script defer src="{{ '/assets/globe/land.js' | relative_url | bust_file_cache }}"></script>
+    <script defer src="{{ '/assets/globe/globe.js' | relative_url | bust_file_cache }}"></script>
+    <script defer src="{{ '/assets/globe/site.js' | relative_url | bust_file_cache }}"></script>
+    {% include gtag.liquid %}
+  </head>
+  <body id="top">
+    {% include globe/icons.liquid %}
+    <a href="#content" class="skip">Skip to content</a>
+    <div class="page">
+      <header>
+        <a class="brand" href="#top"
+          ><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>Hrishikesh Kamath</a
+        >
+        <nav aria-label="Main"><a href="#about">About me</a><a href="#projects">Projects</a><a href="#writing">Writing</a></nav>
+        <a class="mail" href="mailto:kamathhrishi@gmail.com">
+          <svg aria-hidden="true">
+            <use href="#email"/>
+          </svg>
+          Email</a
+        >
+      </header>
+      <main id="content">
+        <section id="about" class="intro" aria-label="About me">
+          <div class="opening">
+            {{ content }}
+            <nav class="social" aria-label="Social profiles">
+              <a href="https://github.com/kamathhrishi" rel="me">
+                <svg aria-hidden="true">
+                  <use href="#github"/>
+                </svg>
+                GitHub</a
+              >
+              <a href="https://www.linkedin.com/in/kamathhrishi/" rel="me">
+                <svg aria-hidden="true">
+                  <use href="#linkedin"/>
+                </svg>
+                LinkedIn</a
+              >
+              <a href="https://x.com/recursiveagi" rel="me" aria-label="X (Twitter)">
+                <svg aria-hidden="true">
+                  <use href="#socialx"/>
+                </svg>
+                <span class="sr">Twitter</span></a
+              >
+              <a href="https://kamathhrishi.substack.com/" rel="me">
+                <svg aria-hidden="true">
+                  <use href="#substack"/>
+                </svg>
+                Substack</a
+              >
+            </nav>
+          </div>
+          <canvas
+            id="atlas"
+            tabindex="0"
+            width="1060"
+            height="916"
+            role="img"
+            aria-label="Illustrated globe of connected websites. Drag to rotate or use the left and right arrow keys. Double click or press Home to reset."
+          ></canvas>
+        </section>
+        {% include globe/projects.liquid %}
+        {% include globe/writing.liquid %}
+        <section id="contact">
+          <h2>Get in touch</h2>
+          <div>
+            <p>If you’d like to work together, I’d love to hear from you.</p>
+            <a class="contact underline" href="mailto:kamathhrishi@gmail.com">kamathhrishi@gmail.com</a>
+          </div>
+        </section>
+      </main>
+      <footer>
+        <a href="#top" class="brand"
+          ><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>Hrishikesh Kamath</a
+        >
+        <nav aria-label="Footer">
+          <button class="domains" aria-haspopup="dialog">Domains</button><a href="https://github.com/kamathhrishi">GitHub</a
+          ><a href="https://x.com/recursiveagi">X</a><a href="https://www.linkedin.com/in/kamathhrishi/">LinkedIn</a>
+        </nav>
+      </footer>
+    </div>
+    {% include globe/dialogs.liquid %}
+  </body>
+</html>

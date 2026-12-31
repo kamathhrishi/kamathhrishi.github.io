@@ -1,7 +1,7 @@
 ---
 layout: paper
 title: projects
-description: Projects by Hrishikesh Kamath, including TheMarketCast.ai, SFContext, StrataLens AI, a distributed web crawler and search engine, and PySyft.
+description: Projects by Hrishikesh Kamath, including SF Context, StrataLens AI, Exposure, TheMarketCast.ai and PySyft.
 permalink: /projects/
 nav: true
 nav_order: 1
@@ -21,16 +21,16 @@ nav_order: 1
 
   <article class="project">
     <div class="project-head">
-      <h3 class="project-name"><span class="dot dot-web" aria-hidden="true"></span>Distributed web crawler and search engine</h3>
+      <h3 class="project-name"><span class="dot dot-web" aria-hidden="true"></span><a href="{{ '/#sf-context' | relative_url }}">SF Context</a></h3>
       <span class="project-year">2026</span>
     </div>
-    <p class="project-desc">I built the crawler and search engine behind <a href="https://sfcontext.com/">SFContext</a> from scratch. SFContext answers market research questions by comparing evidence across thousands of company websites. The index covers 500M+ pages, stays fresh within <span class="nowrap">1–2 days</span> and runs for under $250 a month. Rust crawlers run across a fleet of cheap machines, coordinated through Redis, and search runs on a distributed full-text index of the crawled pages.</p>
+    <p class="project-desc">SF Context is my side project for large-scale web analysis. I built a distributed crawler and search index covering roughly 500 million web pages. AI agents use that index to curate and analyze datasets. I also used the same pages to build Openings for job searches and Disclosed for tracking vendor relationships.</p>
     <p class="project-tags">Rust · Redis · Tantivy</p>
     <p class="project-links">
+      <a href="https://kamathhrishi.substack.com/p/what-if-you-could-query-the-web-like" target="_blank" rel="noopener">How I built SF Context →</a>
       <a href="https://kamathhrishi.substack.com/p/building-a-web-search-engine-1-crawling" target="_blank" rel="noopener">Part 1: Crawling →</a>
       <a href="https://kamathhrishi.substack.com/p/why-building-a-opinionated-web-crawler" target="_blank" rel="noopener">Why an opinionated crawler →</a>
     </p>
-    <p class="project-note">These posts cover earlier versions, from 10M to 50M pages. It has grown a lot since.</p>
   </article>
 
   <article class="project">
@@ -38,15 +38,23 @@ nav_order: 1
       <h3 class="project-name"><span class="dot dot-markets" aria-hidden="true"></span><a href="https://github.com/kamathhrishi/finance-agent" target="_blank" rel="noopener">StrataLens AI</a></h3>
       <span class="project-year">2025–2026</span>
     </div>
-    <p class="project-desc">My attempt at a startup: an AI research assistant for public market investors that answered questions from company filings, earnings calls and news across 500+ tech companies. It started as a multi-agent RAG system that scored 91% on FinanceBench, and I later rebuilt it around filesystem tools as LLMs got better at agentic retrieval, though vector databases still have their place. It's no longer live, and I've open-sourced the code.</p>
+    <p class="project-desc">I tried to turn my interest in investing into a startup. StrataLens was a platform where analysts could use research agents to study public equity markets. I later open-sourced it.</p>
     <p class="project-tags">Python · FastAPI · React</p>
     <div class="project-video">
       <iframe src="https://www.youtube.com/embed/3KwY8c-m2nc?start=2" title="StrataLens AI demo" loading="lazy" allowfullscreen></iframe>
     </div>
     <p class="project-links">
       <a href="https://github.com/kamathhrishi/finance-agent" target="_blank" rel="noopener">Code on GitHub →</a>
-      <a href="https://kamathhrishi.substack.com/p/building-agentic-rag-for-financial" target="_blank" rel="noopener">How I got to 91% →</a>
+      <a href="https://kamathhrishi.substack.com/p/building-agentic-rag-for-financial" target="_blank" rel="noopener">How I built it →</a>
     </p>
+  </article>
+
+  <article class="project">
+    <div class="project-head">
+      <h3 class="project-name"><span class="dot dot-markets" aria-hidden="true"></span><a href="{{ '/#exposure' | relative_url }}">Exposure</a></h3>
+      <span class="project-year">2026</span>
+    </div>
+    <p class="project-desc">I built Exposure so people could create model portfolios around a theme, like rising electricity demand from AI data centers. They could compare long-only and long/short portfolios and see why each holding fit the theme.</p>
   </article>
 
   <article class="project">
@@ -85,7 +93,7 @@ nav_order: 1
       <h3 class="project-name"><span class="dot dot-ai" aria-hidden="true"></span><a href="https://github.com/OpenMined/PySyft" target="_blank" rel="noopener">PySyft, OpenMined</a></h3>
       <span class="project-year">2019–2022</span>
     </div>
-    <p class="project-desc">Core contributor to OpenMined's library for privacy-preserving ML. I implemented operations for FALCON, a secure multi-party computation protocol for private deep learning, its first implementation in Python.</p>
+    <p class="project-desc">I was a core contributor to OpenMined's library for privacy-preserving ML. I implemented operations for FALCON, a secure multi-party computation protocol for private deep learning, its first implementation in Python.</p>
     <p class="project-tags">Python · PyTorch · SMPC · Differential Privacy</p>
   </article>
 
